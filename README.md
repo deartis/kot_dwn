@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.1.10, build 67](https://github.com/deartis/kot_dwn/releases/download/v0.1.10-build67/kot-v0.1.10-build67.apk)**
+**[🚀 Baixar para Android — v0.1.11, build 68](https://github.com/deartis/kot_dwn/releases/download/v0.1.11-build68/kot-v0.1.11-build68.apk)**
 
-- **Tamanho:** `131.915.879 bytes` (~125,8 MB)
-- **SHA-256:** `1c58a1846cf0efd23ec7ad9917db7dd8614e936c9e962057a847c7eaddf22fd1`
-- **Checksum:** [SHA256SUMS-build67.txt](https://github.com/deartis/kot_dwn/releases/download/v0.1.10-build67/SHA256SUMS-build67.txt)
+- **Tamanho:** `131.981.415 bytes` (~125,9 MB)
+- **SHA-256:** `7ccfcb4fae1c0b59841e5e903bf405030b1ced62a770652d4bf2c439daa3058a`
+- **Checksum:** [SHA256SUMS-build68.txt](https://github.com/deartis/kot_dwn/releases/download/v0.1.10-build67/SHA256SUMS-build68.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,13 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.1.11 (Build 68)
+
+- O mapa do Reino de Lealdade carrega o contorno salvo assim que você abre a aba Território.
+- O saldo de Gold é atualizado na loja e na tela inicial depois que a venda é confirmada.
 
 ---
 
