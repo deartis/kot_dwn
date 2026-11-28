@@ -10,7 +10,7 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 - **Tamanho:** `131.981.415 bytes` (~125,9 MB)
 - **SHA-256:** `7ccfcb4fae1c0b59841e5e903bf405030b1ced62a770652d4bf2c439daa3058a`
-- **Checksum:** [SHA256SUMS-build68.txt](https://github.com/deartis/kot_dwn/releases/download/v0.1.10-build67/SHA256SUMS-build68.txt)
+- **Checksum:** [SHA256SUMS-build68.txt](https://github.com/deartis/kot_dwn/releases/download/v0.1.11-build68/SHA256SUMS-build68.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
