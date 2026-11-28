@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.1.12, build 69](https://github.com/deartis/kot_dwn/releases/download/v0.1.12-build69/kot-v0.1.12-build69.apk)**
+**[🚀 Baixar para Android — v0.2.0, build 70](https://github.com/deartis/kot_dwn/releases/download/v0.2.0-build70/kot-v0.2.0-build70.apk)**
 
-- **Tamanho:** `131.997.799 bytes` (~125,9 MB)
-- **SHA-256:** `f5426efb63a28c297057b5acb48a0c16d9c7760b370bfdb75596fe62f6d0e077`
-- **Checksum:** [SHA256SUMS-build69.txt](https://github.com/deartis/kot_dwn/releases/download/v0.1.12-build69/SHA256SUMS-build69.txt)
+- **Tamanho:** `135.111.631` bytes (~128,9 MB)
+- **SHA-256:** `c4bf0966feeffb3f07b7501a7acc5c405b0a029ed42d50f6b838fd42648d86aa`
+- **Checksum:** [SHA256SUMS-build70.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.0-build70/SHA256SUMS-build70.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,16 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.2.0 (Build 70)
+
+- Personalize o estandarte com capa, brasão e lema. O fundador pode fixar a Ordem do Dia para os membros.
+- Agende Marchas, Patrulhas e Cruzadas. Use o Toque de Clarim para convocar a guilda e confirme presença no encontro pelo app.
+- Consulte as Crônicas da guilda para ver a fundação, a distância acumulada em Patrulha e as semanas em que o grupo atingiu a meta de 30 km.
+
+Abra **Guilda** pelo Início, Perfil ou Reino para visitar a Fortaleza.
 
 ---
 
