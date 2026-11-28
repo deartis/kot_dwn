@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.1.11, build 68](https://github.com/deartis/kot_dwn/releases/download/v0.1.11-build68/kot-v0.1.11-build68.apk)**
+**[🚀 Baixar para Android — v0.1.12, build 69](https://github.com/deartis/kot_dwn/releases/download/v0.1.12-build69/kot-v0.1.12-build69.apk)**
 
-- **Tamanho:** `131.981.415 bytes` (~125,9 MB)
-- **SHA-256:** `7ccfcb4fae1c0b59841e5e903bf405030b1ced62a770652d4bf2c439daa3058a`
-- **Checksum:** [SHA256SUMS-build68.txt](https://github.com/deartis/kot_dwn/releases/download/v0.1.11-build68/SHA256SUMS-build68.txt)
+- **Tamanho:** `131.997.799 bytes` (~125,9 MB)
+- **SHA-256:** `f5426efb63a28c297057b5acb48a0c16d9c7760b370bfdb75596fe62f6d0e077`
+- **Checksum:** [SHA256SUMS-build69.txt](https://github.com/deartis/kot_dwn/releases/download/v0.1.12-build69/SHA256SUMS-build69.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.1.12 (Build 69)
+
+- Navegação livre mais suave, com transições graduais da câmera e do marcador entre leituras do GPS.
+- Em Explorar, os controles ficam acima do painel da jornada. Recolha as métricas durante o treino para liberar espaço no mapa.
+- Ajustes de legibilidade e do botão Finalizar jornada em telas estreitas.
 
 ---
 
