@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.2.0, build 70](https://github.com/deartis/kot_dwn/releases/download/v0.2.0-build70/kot-v0.2.0-build70.apk)**
+**[🚀 Baixar para Android — v0.2.1, build 71](https://github.com/deartis/kot_dwn/releases/download/v0.2.1-build71/kot-v0.2.1-build71.apk)**
 
-- **Tamanho:** `135.111.631` bytes (~128,9 MB)
-- **SHA-256:** `c4bf0966feeffb3f07b7501a7acc5c405b0a029ed42d50f6b838fd42648d86aa`
-- **Checksum:** [SHA256SUMS-build70.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.0-build70/SHA256SUMS-build70.txt)
+- **Tamanho:** `135.128.175 bytes` (~128,9 MB)
+- **SHA-256:** `01e853de9e5b95c427d6faf2c262ce08e28a273e8ea0ca91fc726128d64397ea`
+- **Checksum:** [SHA256SUMS-build71.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.1-build71/SHA256SUMS-build71.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.2.1 (Build 71)
+
+- Nova missão na Home para coletar materiais, vender o excedente, fabricar e equipar o primeiro capuz.
+- A Usina Mística fortalece o reino. O tutorial e o Grimório mostram onde conseguir Gold para a forja.
+- A oficina informa o nível necessário antes de liberar a fabricação.
 
 ---
 
