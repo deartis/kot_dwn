@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.2.1, build 71](https://github.com/deartis/kot_dwn/releases/download/v0.2.1-build71/kot-v0.2.1-build71.apk)**
+**[🚀 Baixar para Android — v0.2.2, build 72](https://github.com/deartis/kot_dwn/releases/download/v0.2.2-build72/kot-v0.2.2-build72.apk)**
 
 - **Tamanho:** `135.128.175 bytes` (~128,9 MB)
-- **SHA-256:** `01e853de9e5b95c427d6faf2c262ce08e28a273e8ea0ca91fc726128d64397ea`
-- **Checksum:** [SHA256SUMS-build71.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.1-build71/SHA256SUMS-build71.txt)
+- **SHA-256:** `ea5b5d4efe7e8d851fd921dbc84b64165b9a2f85491ec0304bcb62edd34c248f`
+- **Checksum:** [SHA256SUMS-build72.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.2-build72/SHA256SUMS-build72.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.2.2 (Build 72)
+
+- A mochila equipada amplia o inventário. A grade mostra a capacidade real e avisa quando falta espaço para trocar de mochila.
+- Equipamentos e joias agora aplicam seus bônus de XP e vigor nos treinos sincronizados.
+- Consulte as patrulhas encerradas na Agenda da Guilda para ver distância, participantes e treinos.
 
 ---
 
