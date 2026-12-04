@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.2.2, build 72](https://github.com/deartis/kot_dwn/releases/download/v0.2.2-build72/kot-v0.2.2-build72.apk)**
+**[🚀 Baixar para Android — v0.2.3, build 73](https://github.com/deartis/kot_dwn/releases/download/v0.2.3-build73/kot-v0.2.3-build73.apk)**
 
-- **Tamanho:** `135.128.175 bytes` (~128,9 MB)
-- **SHA-256:** `ea5b5d4efe7e8d851fd921dbc84b64165b9a2f85491ec0304bcb62edd34c248f`
-- **Checksum:** [SHA256SUMS-build72.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.2-build72/SHA256SUMS-build72.txt)
+- **Tamanho:** `135.111.791 bytes` (~128,9 MB)
+- **SHA-256:** `5acd9ad62aa951bab2a1db5ea0367b6a0dacb691b74ba0e3f6a6b5a63599e3a0`
+- **Checksum:** [SHA256SUMS-build73.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.3-build73/SHA256SUMS-build73.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,13 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.2.3 (Build 73)
+
+- **Ganho de XP equilibrado entre caminhada e corrida:** a corrida agora também recebe a Marca do Andarilho (`+35 XP` a cada `300 m`), igualando o ganho de XP por quilômetro em relação à caminhada (~155 XP/km), inclusive em treinos mistos.
+- **Prévia e narração alinhadas:** o contador de XP estimado durante o treino e a narração de voz acompanham a marca de 300 m tanto na caminhada quanto na corrida.
 
 ---
 
