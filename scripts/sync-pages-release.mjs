@@ -210,7 +210,7 @@ async function main() {
   }
 
   html = html.replace(
-    /(<h3[^>]*\bclass="[^"]*\bjs-release-title\b[^"]*"[^>]*">)[\s\S]*?(<\/h3>)/g,
+    /(<h3[^>]*\bclass="[^"]*\bjs-release-title\b[^"]*"[^>]*>)[\s\S]*?(<\/h3>)/g,
     `$1${escapeHtml(full)}$2`
   );
 
