@@ -1,2 +1,2 @@
-5acd9ad62aa951bab2a1db5ea0367b6a0dacb691b74ba0e3f6a6b5a63599e3a0  kot-latest.apk
-5acd9ad62aa951bab2a1db5ea0367b6a0dacb691b74ba0e3f6a6b5a63599e3a0  kot-v0.2.3-build73.apk
+f8ce4850e5da4d8cbf92a37becf51b846d2655efa5c559784cf5c154cf618fdc  kot-v0.2.4-build74.apk
+f8ce4850e5da4d8cbf92a37becf51b846d2655efa5c559784cf5c154cf618fdc  kot-latest.apk
