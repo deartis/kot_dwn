@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.2.5, build 75](https://github.com/deartis/kot_dwn/releases/download/v0.2.5-build75/kot-v0.2.5-build75.apk)**
+**[🚀 Baixar para Android — v0.2.6, build 76](https://github.com/deartis/kot_dwn/releases/download/v0.2.6-build76/kot-v0.2.6-build76.apk)**
 
-- **Tamanho:** `134.684.807 bytes` (~128,4 MB)
-- **SHA-256:** `4a184f5d35210f8e91f09afe9945e2adc85b1b0dba6702aaf5ae3d72e3c03aae`
-- **Checksum:** [SHA256SUMS-build75.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.5-build75/SHA256SUMS-build75.txt)
+- **Tamanho:** `134.701.339 bytes` (~128,5 MB)
+- **SHA-256:** `7880264b8d3a8139afcc12e369ef9f65397754574fd3f3b98816e9dadb76e6f1`
+- **Checksum:** [SHA256SUMS-build76.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.6-build76/SHA256SUMS-build76.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.2.6 (Build 76)
+
+- Home mais limpa, com reino e metas em um painel recolhível.
+- Converse com Elara na tela inicial para saber quantos itens tem na mochila, consultar recursos e acompanhar o progresso. Use **Ouvir Elara** para escutar a resposta com a voz ativada.
+- A missão do primeiro capuz some da conversa quando a peça é detectada na mochila ou equipada.
 
 ---
 
