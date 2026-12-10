@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.2.4, build 74](https://github.com/deartis/kot_dwn/releases/download/v0.2.4-build74/kot-v0.2.4-build74.apk)**
+**[🚀 Baixar para Android — v0.2.5, build 75](https://github.com/deartis/kot_dwn/releases/download/v0.2.5-build75/kot-v0.2.5-build75.apk)**
 
-- **Tamanho:** `135.111.791 bytes` (~128,9 MB)
-- **SHA-256:** `f8ce4850e5da4d8cbf92a37becf51b846d2655efa5c559784cf5c154cf618fdc`
-- **Checksum:** [SHA256SUMS-build74.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.4-build74/SHA256SUMS-build74.txt)
+- **Tamanho:** `134.684.807 bytes` (~128,4 MB)
+- **SHA-256:** `4a184f5d35210f8e91f09afe9945e2adc85b1b0dba6702aaf5ae3d72e3c03aae`
+- **Checksum:** [SHA256SUMS-build75.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.5-build75/SHA256SUMS-build75.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.2.5 (Build 75)
+
+- **Painel de metas vivas na Home:** acompanhe na tela inicial o XP para o próximo nível, os metros restantes para o próximo Cristal de Energia, o progresso da Patrulha da Guilda e a próxima meta ativa da Temporada.
+- **Cartão do Reino e convite da Elara aprimorados:** alerta visual quando o Escudo do Reino estiver abaixo de 70% e convite da Elara após a atividade funcionando com matérias-primas da mochila mesmo quando o registro do reino no mapa ainda está pendente.
+- **Agenda da Guilda:** exibição padronizada dos avatares dos membros confirmados nos encontros agendados.
 
 ---
 
