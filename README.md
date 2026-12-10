@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.2.6, build 76](https://github.com/deartis/kot_dwn/releases/download/v0.2.6-build76/kot-v0.2.6-build76.apk)**
+**[🚀 Baixar para Android — v0.2.7, build 77](https://github.com/deartis/kot_dwn/releases/download/v0.2.7-build77/kot-v0.2.7-build77.apk)**
 
-- **Tamanho:** `134.701.339 bytes` (~128,5 MB)
-- **SHA-256:** `7880264b8d3a8139afcc12e369ef9f65397754574fd3f3b98816e9dadb76e6f1`
-- **Checksum:** [SHA256SUMS-build76.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.6-build76/SHA256SUMS-build76.txt)
+- **Tamanho:** `134.717.807 bytes` (~128,5 MB)
+- **SHA-256:** `a471fc66c2d59bc7e3bc28a82b5b0ff85bc7de8df0774b51a3ff48122c24ae31`
+- **Checksum:** [SHA256SUMS-build77.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.7-build77/SHA256SUMS-build77.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.2.7 (Build 77)
+
+- Home despoluída com a Elara em destaque ampliado na tela inicial, recepção contextual de boas-vindas e atalho direto para os primeiros passos.
+- Novo tópico **Boas-vindas** na conversa com a Elara e painel **Reino e metas** em janela modal dedicada.
+- Correção do compartilhamento no resumo da jornada mantendo **Compartilhar** e **Concluir** visíveis, limitando a resolução do pôster e liberando nova tentativa quando não há resposta do compartilhamento nativo.
 
 ---
 
