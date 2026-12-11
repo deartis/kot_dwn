@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.2.8, build 78](https://github.com/deartis/kot_dwn/releases/download/v0.2.8-build78/kot-v0.2.8-build78.apk)**
+**[🚀 Baixar para Android — v0.2.9, build 79](https://github.com/deartis/kot_dwn/releases/download/v0.2.9-build79/kot-v0.2.9-build79.apk)**
 
-- **Tamanho:** `134.734.307 bytes` (~128,5 MB)
-- **SHA-256:** `dcdb373497a2bf5a5010ba3333b0aa5b64f0e51a926b2f4d9fd9ee155361089d`
-- **Checksum:** [SHA256SUMS-build78.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.8-build78/SHA256SUMS-build78.txt)
+- **Tamanho:** `134.799.843 bytes` (~128,6 MB)
+- **SHA-256:** `1033069e341f45a05aef9ece594f1ac819234a113222553a0fc800dcf7e0df4b`
+- **Checksum:** [SHA256SUMS-build79.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.9-build79/SHA256SUMS-build79.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.2.9 (Build 79)
+
+- O Elixir da Sabedoria e a Infusão do Rastreador agora rendem bônus pelo trecho da jornada em que estiverem ativos, mesmo que a poção expire antes do fim.
+- Depois de sincronizar, o resumo da jornada mostra os drops confirmados e o XP extra do equipamento e do elixir.
+- O contador durante a jornada indica que os drops exibidos são uma prévia e inclui pele animal.
 
 ---
 
