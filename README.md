@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.2.7, build 77](https://github.com/deartis/kot_dwn/releases/download/v0.2.7-build77/kot-v0.2.7-build77.apk)**
+**[🚀 Baixar para Android — v0.2.8, build 78](https://github.com/deartis/kot_dwn/releases/download/v0.2.8-build78/kot-v0.2.8-build78.apk)**
 
-- **Tamanho:** `134.717.807 bytes` (~128,5 MB)
-- **SHA-256:** `a471fc66c2d59bc7e3bc28a82b5b0ff85bc7de8df0774b51a3ff48122c24ae31`
-- **Checksum:** [SHA256SUMS-build77.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.7-build77/SHA256SUMS-build77.txt)
+- **Tamanho:** `134.734.307 bytes` (~128,5 MB)
+- **SHA-256:** `dcdb373497a2bf5a5010ba3333b0aa5b64f0e51a926b2f4d9fd9ee155361089d`
+- **Checksum:** [SHA256SUMS-build78.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.8-build78/SHA256SUMS-build78.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,13 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.2.8 (Build 78)
+
+- **Voz própria e animação da Elara:** a guia do vilarejo agora fala com voz própria, anima a boca no retrato da Home e no diálogo enquanto fala e oferece opção de voz online quando disponível no aparelho.
+- **Orientação contextual para iniciantes:** atalho direto para preparar a primeira jornada, acompanhamento dos materiais e Gold necessários para forjar o primeiro capuz na conversa sobre a mochila e tópico **Vídeos** no Android explicando as recompensas opcionais da Tenda do Bardo.
 
 ---
 
