@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.2.9, build 79](https://github.com/deartis/kot_dwn/releases/download/v0.2.9-build79/kot-v0.2.9-build79.apk)**
+**[🚀 Baixar para Android — v0.2.10, build 80](https://github.com/deartis/kot_dwn/releases/download/v0.2.10-build80/kot-v0.2.10-build80.apk)**
 
 - **Tamanho:** `134.799.843 bytes` (~128,6 MB)
-- **SHA-256:** `1033069e341f45a05aef9ece594f1ac819234a113222553a0fc800dcf7e0df4b`
-- **Checksum:** [SHA256SUMS-build79.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.9-build79/SHA256SUMS-build79.txt)
+- **SHA-256:** `0af7b20a806ae6f6bb227af057a4dd58a4e526d59fd6dcc8199f83a3ec900edf`
+- **Checksum:** [SHA256SUMS-build80.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.10-build80/SHA256SUMS-build80.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.2.10 (Build 80)
+
+- As cargas de energia dos treinos agora podem ser gastas na Marcenaria e na Ferraria. As receitas pedem de 1 a 3 cargas conforme o nível, além de materiais e uma taxa menor em Gold.
+- As oficinas mostram o custo e seu saldo de cargas antes da forja. Você pode guardar energia para equipamentos ou canalizá-la na Usina Mística para ajudar o Reino.
+- O primeiro capuz agora pede 1 carga, 4 madeiras, 2 pedras e 6 Gold. A missão inicial acompanha o novo custo.
 
 ---
 
