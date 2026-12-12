@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.1, build 82](https://github.com/deartis/kot_dwn/releases/download/v0.3.1-build82/kot-v0.3.1-build82.apk)**
+**[🚀 Baixar para Android — v0.3.2, build 83](https://github.com/deartis/kot_dwn/releases/download/v0.3.2-build83/kot-v0.3.2-build83.apk)**
 
-- **Tamanho:** `135.283.256 bytes` (~129,0 MB)
-- **SHA-256:** `aab0f3ed1cb5a79e3f85316b117f4245dabb26f5146929b38bea731bd0d640f3`
-- **Checksum:** [SHA256SUMS-build82.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.1-build82/SHA256SUMS-build82.txt)
+- **Tamanho:** `137.766.405 bytes` (~131,4 MB)
+- **SHA-256:** `6e711b75f1e27b8139bfe2bc56ab92f7f773bb24bb12966fcc3020303b43aa20`
+- **Checksum:** [SHA256SUMS-build83.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.2-build83/SHA256SUMS-build83.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,13 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.2 (Build 83)
+
+- O mascote 3D chegou à Home com olhos, pelagem e cristal mais detalhados.
+- Ele acompanha o toque, acena, boceja e se espreguiça. Ao selecionar corrida, veja o aquecimento.
 
 ---
 
