@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.3, build 84](https://github.com/deartis/kot_dwn/releases/download/v0.3.3-build84/kot-v0.3.3-build84.apk)**
+**[🚀 Baixar para Android — v0.3.4, build 85](https://github.com/deartis/kot_dwn/releases/download/v0.3.4-build85/kot-v0.3.4-build85.apk)**
 
-- **Tamanho:** `139.306.109 bytes` (~132,9 MB)
-- **SHA-256:** `bcd84c736fee60fc71a8aee1d2fe61b90d9861986f0424828b38b1a6de82efb9`
-- **Checksum:** [SHA256SUMS-build84.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.3-build84/SHA256SUMS-build84.txt)
+- **Tamanho:** `136.210.505 bytes` (~129,9 MB)
+- **SHA-256:** `d75cb0adea4b770fc54d8f1846f09fd526014932c7fa1985a93bfb7e7d07ecbe`
+- **Checksum:** [SHA256SUMS-build85.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.4-build85/SHA256SUMS-build85.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.4 (Build 85)
+
+- O +KOT cumprimenta você pelo nome na abertura, reage à escolha de Caminhada ou Corrida e comemora quando você sobe de nível.
+- O guia ganhou a voz do Arauto, oito expressões faciais e movimentos da boca que acompanham a fala.
+- As saudações respeitam o controle de voz. Para desligar só as falas automáticas, abra Conversar e desative Falas espontâneas.
 
 ---
 
