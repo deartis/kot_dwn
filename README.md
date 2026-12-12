@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.0, build 81](https://github.com/deartis/kot_dwn/releases/download/v0.3.0-build81/kot-v0.3.0-build81.apk)**
+**[🚀 Baixar para Android — v0.3.1, build 82](https://github.com/deartis/kot_dwn/releases/download/v0.3.1-build82/kot-v0.3.1-build82.apk)**
 
-- **Tamanho:** `135.135.800 bytes` (~128,9 MB)
-- **SHA-256:** `a4c639410b723a7a6189db981c78841c6fc847fca829780a070d7339cd0da63c`
-- **Checksum:** [SHA256SUMS-build81.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.0-build81/SHA256SUMS-build81.txt)
+- **Tamanho:** `135.283.256 bytes` (~129,0 MB)
+- **SHA-256:** `aab0f3ed1cb5a79e3f85316b117f4245dabb26f5146929b38bea731bd0d640f3`
+- **Checksum:** [SHA256SUMS-build82.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.1-build82/SHA256SUMS-build82.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.1 (Build 82)
+
+- **Destaque do seu Nível na Home:** novo painel dourado no topo da tela inicial exibindo seu Nível atual, barra de progresso de XP e o bônus ativo de XP dos seus equipamentos e poções.
+- **Nível em destaque no Compartilhamento:** o card de vitória e a legenda para Status/Stories agora trazem o brasão do seu Nível ampliado e a provocação **"Qual seu Nível no K.O.T?"**.
+- **Guia para Equipamentos e +XP:** toque no painel de Nível na Home ou no convite pós-treino para ver o passo a passo acionável de como forjar equipamentos, aprimorar peças, engastar Safiras (+5% XP), usar Poção da Sabedoria (+50% XP) e aproveitar os bônus do Vilarejo.
 
 ---
 
