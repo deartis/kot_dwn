@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.2, build 83](https://github.com/deartis/kot_dwn/releases/download/v0.3.2-build83/kot-v0.3.2-build83.apk)**
+**[🚀 Baixar para Android — v0.3.3, build 84](https://github.com/deartis/kot_dwn/releases/download/v0.3.3-build84/kot-v0.3.3-build84.apk)**
 
-- **Tamanho:** `137.766.405 bytes` (~131,4 MB)
-- **SHA-256:** `6e711b75f1e27b8139bfe2bc56ab92f7f773bb24bb12966fcc3020303b43aa20`
-- **Checksum:** [SHA256SUMS-build83.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.2-build83/SHA256SUMS-build83.txt)
+- **Tamanho:** `139.306.109 bytes` (~132,9 MB)
+- **SHA-256:** `bcd84c736fee60fc71a8aee1d2fe61b90d9861986f0424828b38b1a6de82efb9`
+- **Checksum:** [SHA256SUMS-build84.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.3-build84/SHA256SUMS-build84.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.3 (Build 84)
+
+- Na Home, o mascote aparece da cintura para cima e acompanha seu toque com o olhar.
+- Durante a jornada, ele caminha ou corre conforme a modalidade escolhida.
+- Após 6 segundos sem passos ou deslocamento detectado, ele descansa. Quando você volta a se mover, ele acompanha você de novo. A pausa automática do treino continua em 60 segundos.
 
 ---
 
