@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.4, build 85](https://github.com/deartis/kot_dwn/releases/download/v0.3.4-build85/kot-v0.3.4-build85.apk)**
+**[🚀 Baixar para Android — v0.3.5, build 86](https://github.com/deartis/kot_dwn/releases/download/v0.3.5-build86/kot-v0.3.5-build86.apk)**
 
 - **Tamanho:** `136.210.505 bytes` (~129,9 MB)
-- **SHA-256:** `d75cb0adea4b770fc54d8f1846f09fd526014932c7fa1985a93bfb7e7d07ecbe`
-- **Checksum:** [SHA256SUMS-build85.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.4-build85/SHA256SUMS-build85.txt)
+- **SHA-256:** `ca85f090efa22c23002593bc78848db2f174d1e2108504b482653bfe9500c2ca`
+- **Checksum:** [SHA256SUMS-build86.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.5-build86/SHA256SUMS-build86.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,13 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.5 (Build 86)
+
+- O +KOT deixou de repetir o cumprimento quando você volta à tela inicial depois de visitar outra área do jogo.
+- A saudação de abertura e as comemorações de nível continuam disponíveis.
 
 ---
 
