@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.2.10, build 80](https://github.com/deartis/kot_dwn/releases/download/v0.2.10-build80/kot-v0.2.10-build80.apk)**
+**[🚀 Baixar para Android — v0.3.0, build 81](https://github.com/deartis/kot_dwn/releases/download/v0.3.0-build81/kot-v0.3.0-build81.apk)**
 
-- **Tamanho:** `134.799.843 bytes` (~128,6 MB)
-- **SHA-256:** `0af7b20a806ae6f6bb227af057a4dd58a4e526d59fd6dcc8199f83a3ec900edf`
-- **Checksum:** [SHA256SUMS-build80.txt](https://github.com/deartis/kot_dwn/releases/download/v0.2.10-build80/SHA256SUMS-build80.txt)
+- **Tamanho:** `135.135.800 bytes` (~128,9 MB)
+- **SHA-256:** `a4c639410b723a7a6189db981c78841c6fc847fca829780a070d7339cd0da63c`
+- **Checksum:** [SHA256SUMS-build81.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.0-build81/SHA256SUMS-build81.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.0 (Build 81)
+
+- O fundador pode escolher e trocar o Espírito representante da guilda na Fortaleza.
+- Conheça Aurora, Ferro, Véu, Runa e Fera no Círculo dos Cinco. Cada Espírito tem uma ilustração e uma história. O representante escolhido fica visível na tela da guilda e nos detalhes da Fortaleza.
+- A escolha é narrativa e a Patrulha Semanal mantém sua pontuação atual.
 
 ---
 
