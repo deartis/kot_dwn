@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.6, build 87](https://github.com/deartis/kot_dwn/releases/download/v0.3.6-build87/kot-v0.3.6-build87.apk)**
+**[🚀 Baixar para Android — v0.3.7, build 88](https://github.com/deartis/kot_dwn/releases/download/v0.3.7-build88/kot-v0.3.7-build88.apk)**
 
 - **Tamanho:** `136.259.625 bytes` (~129,9 MB)
-- **SHA-256:** `0909d7322e4920a341cc16bb3f5d033b45bbe1add688843682d6662170ddd718`
-- **Checksum:** [SHA256SUMS-build87.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.6-build87/SHA256SUMS-build87.txt)
+- **SHA-256:** `dca63894eb796eada035f485f1e864609054411d79025f3edda4f3d682ef103a`
+- **Checksum:** [SHA256SUMS-build88.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.7-build88/SHA256SUMS-build88.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,13 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.7 (Build 88)
+
+- **Poções nos slots da mochila:** o **Elixir da Sabedoria**, a **Poção de Vigor Rápido** e a **Infusão do Rastreador** agora aparecem diretamente nos slots da grade da mochila com ícone e quantidade, alinhados ao contador de slots ocupados.
+- **Consumo rápido direto pelo slot:** toque em qualquer poção na mochila para ver o efeito, a duração e ativar com **Beber Agora** (ou **Renovar Elixir**), atualizando o HUD de buffs e o estoque na hora.
 
 ---
 
