@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.7, build 88](https://github.com/deartis/kot_dwn/releases/download/v0.3.7-build88/kot-v0.3.7-build88.apk)**
+**[🚀 Baixar para Android — v0.3.8, build 89](https://github.com/deartis/kot_dwn/releases/download/v0.3.8-build89/kot-v0.3.8-build89.apk)**
 
-- **Tamanho:** `136.259.625 bytes` (~129,9 MB)
-- **SHA-256:** `dca63894eb796eada035f485f1e864609054411d79025f3edda4f3d682ef103a`
-- **Checksum:** [SHA256SUMS-build88.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.7-build88/SHA256SUMS-build88.txt)
+- **Tamanho:** `136.276.009 bytes` (~130,0 MB)
+- **SHA-256:** `a3e7fa31013dab0cae4669e4bc397e4d25baf56d0a855ddc18891a898ceef8b6`
+- **Checksum:** [SHA256SUMS-build89.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.8-build89/SHA256SUMS-build89.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.8 (Build 89)
+
+- O +KOT agora lembra uma jornada confirmada e pode mencionar a distância e o reino ao cumprimentar você.
+- A conversa retoma o último assunto escolhido. A memória fica neste aparelho, separada por conta e servidor.
+- Para apagar essas lembranças, desative Memória do +KOT na conversa com o mascote.
 
 ---
 
