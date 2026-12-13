@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.5, build 86](https://github.com/deartis/kot_dwn/releases/download/v0.3.5-build86/kot-v0.3.5-build86.apk)**
+**[🚀 Baixar para Android — v0.3.6, build 87](https://github.com/deartis/kot_dwn/releases/download/v0.3.6-build87/kot-v0.3.6-build87.apk)**
 
-- **Tamanho:** `136.210.505 bytes` (~129,9 MB)
-- **SHA-256:** `ca85f090efa22c23002593bc78848db2f174d1e2108504b482653bfe9500c2ca`
-- **Checksum:** [SHA256SUMS-build86.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.5-build86/SHA256SUMS-build86.txt)
+- **Tamanho:** `136.259.625 bytes` (~129,9 MB)
+- **SHA-256:** `0909d7322e4920a341cc16bb3f5d033b45bbe1add688843682d6662170ddd718`
+- **Checksum:** [SHA256SUMS-build87.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.6-build87/SHA256SUMS-build87.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,13 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.6 (Build 87)
+
+- **Identidade oficial do mascote (`+KOT · Kobold das Trilhas`):** o guia 3D na Home e na conversa agora carrega oficialmente o título **Kobold das Trilhas**.
+- **Novo tópico `História`:** abra a conversa com o `+KOT` e toque em **História** para conhecer a origem dos Kobolds das Trilhas — a linhagem que une o fôlego dos lobos, a arrancada dos guepardos e o Cristal de Energia no peito que brilha mais forte conforme o seu Nível no K.O.T.
 
 ---
 
