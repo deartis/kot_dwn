@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.10, build 94](https://github.com/deartis/kot_dwn/releases/download/v0.3.10-build94/kot-v0.3.10-build94.apk)**
+**[🚀 Baixar para Android — v0.3.11, build 95](https://github.com/deartis/kot_dwn/releases/download/v0.3.11-build95/kot-v0.3.11-build95.apk)**
 
-- **Tamanho:** `139.674.304 bytes` (~133,2 MB)
-- **SHA-256:** `c37da78b15fcc8ac3e663be0afd46051474b80163bb4b4c88f7fccee936e1f8f`
-- **Checksum:** [SHA256SUMS-build94.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.10-build94/SHA256SUMS-build94.txt)
+- **Tamanho:** `136.276.077 bytes` (~130,0 MB)
+- **SHA-256:** `ae7fd8d04a4d5c4791f304132a30e9eb0de7932920c35cbb306a0afe9ef60d5b`
+- **Checksum:** [SHA256SUMS-build95.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.11-build95/SHA256SUMS-build95.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,13 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.11 (Build 95)
+
+- A voz original do Arauto voltou! Os anúncios usam novamente a voz do aparelho, como na versão 0.3.9.
+- Removemos as gravações da versão 0.3.10 e a prévia por toque longo. O botão de som continua ligando e desligando a narração.
 
 ---
 
