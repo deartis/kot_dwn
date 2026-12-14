@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.9, build 93](https://github.com/deartis/kot_dwn/releases/download/v0.3.9-build93/kot-v0.3.9-build93.apk)**
+**[🚀 Baixar para Android — v0.3.10, build 94](https://github.com/deartis/kot_dwn/releases/download/v0.3.10-build94/kot-v0.3.10-build94.apk)**
 
-- **Tamanho:** `136.276.077 bytes` (~130,0 MB)
-- **SHA-256:** `ae31b0d72462123adc9e09a88a5e93a60636f6c4c3d40ff9193e26b0a14a8936`
-- **Checksum:** [SHA256SUMS-build93.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.9-build93/SHA256SUMS-build93.txt)
+- **Tamanho:** `139.674.304 bytes` (~133,2 MB)
+- **SHA-256:** `c37da78b15fcc8ac3e663be0afd46051474b80163bb4b4c88f7fccee936e1f8f`
+- **Checksum:** [SHA256SUMS-build94.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.10-build94/SHA256SUMS-build94.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,14 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.10 (Build 94)
+
+- O Arauto Real ganhou voz medieval em português brasileiro. As novas gravações de IA funcionam sem internet.
+- Para ouvir uma prévia, deixe a voz ligada e mantenha pressionado o botão de som na tela inicial.
+- O Arauto anuncia o início do treino. Nomes de reinos e dados do treino continuam com a voz do aparelho.
 
 ---
 
