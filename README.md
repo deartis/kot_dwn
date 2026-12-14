@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.8, build 89](https://github.com/deartis/kot_dwn/releases/download/v0.3.8-build89/kot-v0.3.8-build89.apk)**
+**[🚀 Baixar para Android — v0.3.9, build 93](https://github.com/deartis/kot_dwn/releases/download/v0.3.9-build93/kot-v0.3.9-build93.apk)**
 
-- **Tamanho:** `136.276.009 bytes` (~130,0 MB)
-- **SHA-256:** `a3e7fa31013dab0cae4669e4bc397e4d25baf56d0a855ddc18891a898ceef8b6`
-- **Checksum:** [SHA256SUMS-build89.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.8-build89/SHA256SUMS-build89.txt)
+- **Tamanho:** `136.276.077 bytes` (~130,0 MB)
+- **SHA-256:** `ae31b0d72462123adc9e09a88a5e93a60636f6c4c3d40ff9193e26b0a14a8936`
+- **Checksum:** [SHA256SUMS-build93.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.9-build93/SHA256SUMS-build93.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,13 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.9 (Build 93)
+
+- **Conversa inteligente com o `+KOT`:** agora você pode digitar perguntas livres na conversa com o mascote na Home — ele conhece receitas, expansão da mochila, poções, joias (Caos, Safira e Esmeralda), Curtume, refino, reinos, guilda e responde com dados reais do seu perfil (nível, XP, Gold, cargas de energia, reino e poções).
+- **Tela de atividade ativa redesenhada:** o `+KOT` agora aparece grande e **de frente** caminhando ou correndo com você durante o treino, com os dados de **Distância**, **Tempo** e **Ritmo** organizados em uma faixa compacta e limpa.
 
 ---
 
