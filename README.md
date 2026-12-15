@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.11, build 95](https://github.com/deartis/kot_dwn/releases/download/v0.3.11-build95/kot-v0.3.11-build95.apk)**
+**[🚀 Baixar para Android — v0.3.11, build 96](https://github.com/deartis/kot_dwn/releases/download/v0.3.11-build96/kot-v0.3.11-build96.apk)**
 
 - **Tamanho:** `136.276.077 bytes` (~130,0 MB)
-- **SHA-256:** `ae7fd8d04a4d5c4791f304132a30e9eb0de7932920c35cbb306a0afe9ef60d5b`
-- **Checksum:** [SHA256SUMS-build95.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.11-build95/SHA256SUMS-build95.txt)
+- **SHA-256:** `d5db69b7824a67b199641f6e1430e9772d8f4cb1b269aad5cb7382d284306bc7`
+- **Checksum:** [SHA256SUMS-build96.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.11-build96/SHA256SUMS-build96.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,13 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.11 (Build 96)
+
+- A partir do nível 60, cada novo nível custa 1.700 XP com a base padrão. Você pode continuar evoluindo sem limite.
+- Até o nível 60, o custo sobe 100 XP a cada cinco níveis. O ganho de XP por atividade continua igual.
 
 ---
 
