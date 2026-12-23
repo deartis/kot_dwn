@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.11, build 96](https://github.com/deartis/kot_dwn/releases/download/v0.3.11-build96/kot-v0.3.11-build96.apk)**
+**[🚀 Baixar para Android — v0.3.12, build 97](https://github.com/deartis/kot_dwn/releases/download/v0.3.12-build97/kot-v0.3.12-build97.apk)**
 
-- **Tamanho:** `136.276.077 bytes` (~130,0 MB)
-- **SHA-256:** `d5db69b7824a67b199641f6e1430e9772d8f4cb1b269aad5cb7382d284306bc7`
-- **Checksum:** [SHA256SUMS-build96.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.11-build96/SHA256SUMS-build96.txt)
+- **Tamanho:** `136.440.053 bytes` (~130,1 MB)
+- **SHA-256:** `471d823c53e8adf86b650d23f0ab67910b70c82a16cb946afb70b39a59a9e016`
+- **Checksum:** [SHA256SUMS-build97.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.12-build97/SHA256SUMS-build97.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,15 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.12 (Build 97)
+
+- **+KOT muito mais inteligente na Home:** ao abrir o app, o mascote agora analisa seu progresso real — quanto XP falta pro próximo nível, equipamentos prontos (ou quase prontos) para forjar, convocações reais, eventos da guilda, disputa pela Coroa, obras do reino, poções paradas, sequência de dias e ritmo semanal.
+- **Ações de 1 toque e botão "Outra dica":** o card do `+KOT` traz um atalho direto para a dica do momento (como ir pra Mochila, Usina Mística, Reino ou iniciar a jornada) e permite alternar entre várias dicas personalizadas.
+- **Lembretes proativos do +KOT:** notificações gentis agendadas no seu horário habitual de treino (respeitando a janela silenciosa 07:30–21:00) com dicas reais do seu progresso e convite acolhedor se ficar 3 dias sem treinar. Você pode ligar ou desligar em **Lembretes do +KOT** dentro da conversa com o mascote.
+- **Chat do +KOT turbinado:** o mascote agora conversa com contexto real da sua conta, mais memória na sessão e suporte híbrido à IA mais avançada com fallback automático local.
 
 ---
 
