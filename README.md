@@ -6,11 +6,11 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 
 ## Baixar e instalar
 
-**[🚀 Baixar para Android — v0.3.12, build 97](https://github.com/deartis/kot_dwn/releases/download/v0.3.12-build97/kot-v0.3.12-build97.apk)**
+**[🚀 Baixar para Android — v0.3.13, build 98](https://github.com/deartis/kot_dwn/releases/download/v0.3.13-build98/kot-v0.3.13-build98.apk)**
 
-- **Tamanho:** `136.440.053 bytes` (~130,1 MB)
-- **SHA-256:** `471d823c53e8adf86b650d23f0ab67910b70c82a16cb946afb70b39a59a9e016`
-- **Checksum:** [SHA256SUMS-build97.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.12-build97/SHA256SUMS-build97.txt)
+- **Tamanho:** `136.521.973 bytes` (~130,2 MB)
+- **SHA-256:** `e6bc4036ad7ae60f92408234ff73fc6605da3bd04da25698cd18c6dee4fec42f`
+- **Checksum:** [SHA256SUMS-build98.txt](https://github.com/deartis/kot_dwn/releases/download/v0.3.13-build98/SHA256SUMS-build98.txt)
 - **Requisitos:** Android 7.0 ou superior.
 
 ### Como instalar ou atualizar
@@ -19,6 +19,13 @@ Um app que transforma caminhadas e corridas em uma aventura de evolução de per
 2. Abra o arquivo baixado. Se o Android solicitar, permita que o navegador instale o aplicativo.
 3. Conclua a instalação e abra o app.
 4. *Já possui uma versão anterior instalada?* Basta baixar o APK e instalar por cima para atualizar com todos os seus dados preservados.
+
+---
+
+## Novidades da v0.3.13 (Build 98)
+
+- Em **Perfil → Histórico de expedições**, toque em **Compartilhar último treino** para reabrir o card e enviá-lo como imagem.
+- O app guarda o card no aparelho por conta. Você pode fechar e reabrir o app e recuperar o card mesmo se o treino ainda estiver aguardando sincronização.
 
 ---
 
